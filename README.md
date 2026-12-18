@@ -46,7 +46,7 @@ Portfolio/
 │   ├── photo/
 │   │   └── photo.png              # Profile photo (About section + Lanyard card)
 │   ├── resume/
-│   │   └── Resume.pdf             # Downloadable resume
+│   │   └── Resume2.pdf            # Downloadable resume
 │   ├── certificates/              # Certificate images (.png)
 │   ├── projects/                  # Project screenshot images (.png)
 │   └── skills/                    # Tech stack icon images (.png)
@@ -138,7 +138,7 @@ Save your photo to `public/photo/photo.png`. Used in:
 
 ### Resume
 
-Save your resume to `public/resume/Resume.pdf`. The `personalInfo.resume` field in `portfolio.ts` points to `/resume/Resume.pdf` and feeds all Resume buttons. The `download="Pawan_Sain_Resume.pdf"` attribute forces a download instead of opening in the browser.
+Save your resume to `public/resume/Resume2.pdf`. The `personalInfo.resume` field in `portfolio.ts` points to `/resume/Resume2.pdf` and feeds all Resume buttons. The `download="Pawan_Sain_Resume.pdf"` attribute forces a download instead of opening in the browser.
 
 ### Adding Project Images
 
