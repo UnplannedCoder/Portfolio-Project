@@ -44,7 +44,7 @@ Portfolio/
 ├── public/
 │   ├── favicon.png                # Browser tab icon
 │   ├── photo/
-│   │   └── photo.jpg              # Profile photo (About section + Lanyard card)
+│   │   └── photo.png              # Profile photo (About section + Lanyard card)
 │   ├── resume/
 │   │   └── Resume.pdf             # Downloadable resume
 │   ├── certificates/              # Certificate images (.png)
@@ -131,7 +131,7 @@ All personal content lives in one file — **`src/data/portfolio.ts`**.
 
 ### Profile Photo
 
-Save your photo to `public/photo/photo.jpg`. Used in:
+Save your photo to `public/photo/photo.png`. Used in:
 
 - The **About** section avatar box
 - The **Lanyard 3D card** front face
@@ -170,7 +170,7 @@ The 3D card is toggled by the **Show Card / Hide Card** button in the Hero secti
   gravity={[0, -40, 0]}
   fov={16}
   transparent={true}
-  frontImage="/photo/photo.jpg"
+  frontImage="/photo/photo.png"
   imageFit="cover"
 />
 ```

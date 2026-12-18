@@ -25,7 +25,7 @@ import lanyardPNG from "../../assets/lanyard/lanyard.png";
 // Preload 3D assets & textures so card appears instantly without delay
 useGLTF.preload(cardGLB as string);
 useTexture.preload(lanyardPNG as string);
-useTexture.preload("/photo/photo.jpg");
+useTexture.preload("/photo/photo.png");
 
 extend({ MeshLineGeometry, MeshLineMaterial });
 

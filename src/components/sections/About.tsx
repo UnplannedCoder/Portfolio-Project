@@ -64,7 +64,7 @@ export default function About() {
               <div
                 className="relative w-52 h-52 md:w-64 md:h-64 rounded-2xl shadow-2xl shadow-violet-500/20 ring-2 ring-violet-500/30"
                 style={{
-                  backgroundImage: "url(/photo/photo.jpg)",
+                  backgroundImage: "url(/photo/photo.png)",
                   backgroundSize: "cover",
                   backgroundPosition: "center top",
                 }}

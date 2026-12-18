@@ -22,7 +22,7 @@ import lanyardPNG from "@/assets/lanyard/lanyard.png";
 // Preload 3D models and textures in background
 useGLTF.preload(cardGLB as string);
 useTexture.preload(lanyardPNG as string);
-useTexture.preload("/photo/photo.jpg");
+useTexture.preload("/photo/photo.png");
 
 const roles = ["Data Analyst", "Full Stack Developer"];
 
@@ -72,7 +72,7 @@ export default function Hero() {
 
   useEffect(() => {
     const img = new Image();
-    img.src = "/photo/photo.jpg";
+    img.src = "/photo/photo.png";
   }, []);
 
   return (
@@ -265,7 +265,7 @@ export default function Hero() {
                   gravity={[0, -40, 0]}
                   fov={16}
                   transparent={true}
-                  frontImage="/photo/photo.jpg"
+                  frontImage="/photo/photo.png"
                   imageFit="cover"
                 />
               </LanyardErrorBoundary>
